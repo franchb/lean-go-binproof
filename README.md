@@ -70,7 +70,7 @@ lean-go-fsm theorems about Release   (lean-go-fsm, Lean kernel)
 **Proved** (Lean kernel): everything between `Release.enabled` and the instruction
 words, *relative to LNSym's model of those instructions*.
 
-**Checked by scripts, not proved** (`scripts/check-all.sh`; the CI workflow that runs it is pending, see below):
+**Checked by scripts, not proved** (`scripts/check-all.sh`, also in CI):
 
 * `go/clamp` and `go/release` are byte-identical to the generated files upstream at
   the pinned lean-go / lean-go-fsm commits.
@@ -211,13 +211,6 @@ are not.
    any base), so the theorem covers the linked address too.
 5. Allocation (`StepResult`) only after deciding what runtime contract you're
    willing to trust.
-
-## CI
-
-The workflow (`.github/workflows/ci.yml`, which runs `scripts/check-all.sh` on
-ubuntu-latest with pinned actions) is not in the repo yet. The token that created the
-repo lacks the `workflow` scope, so it will be added in a follow-up. Until then, run
-`scripts/check-all.sh` locally.
 
 ## License
 
