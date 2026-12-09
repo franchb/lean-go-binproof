@@ -1,0 +1,241 @@
+TEXT github.com/franchb/lean-go-binproof/go/release.StepResult(SB) github.com/franchb/lean-go-binproof/go/release/functions.go
+  functions.go:60	0xa20d0			f9400b90		MOVD 16(R28), R16							
+  functions.go:60	0xa20d4			eb3063ff		CMP R16, RSP								
+  functions.go:60	0xa20d8			54001ce9		BLS 231(PC)								
+  functions.go:60	0xa20dc			f81b0ffe		MOVD.W R30, -80(RSP)							
+  functions.go:60	0xa20e0			f81f83fd		MOVD R29, -8(RSP)							
+  functions.go:60	0xa20e4			d10023fd		SUB $8, RSP, R29							
+  functions.go:65	0xa20e8			d3401c03		UBFX $0, R0, $8, R3							
+  functions.go:65	0xa20ec			35000903		CBNZW R3, 72(PC)							
+  functions.go:67	0xa20f0			d3401c23		UBFX $0, R1, $8, R3							
+  functions.go:67	0xa20f4			7100047f		CMPW $1, R3								
+  functions.go:68	0xa20f8			54000068		BHI 3(PC)								
+  functions.go:74	0xa20fc			34000143		CBZW R3, 10(PC)								
+  functions.go:74	0xa2100			14000005		JMP 5(PC)								
+  functions.go:70	0xa2104			71000c7f		CMPW $3, R3								
+  functions.go:70	0xa2108			54000480		BEQ 36(PC)								
+  functions.go:72	0xa210c			7100107f		CMPW $4, R3								
+  functions.go:72	0xa2110			540000a1		BNE 5(PC)								
+  functions.go:127	0xa2114			aa1f03e1		MOVD ZR, R1								
+  functions.go:127	0xa2118			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:127	0xa211c			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:127	0xa2120			d65f03c0		RET									
+  functions.go:81	0xa2124			b27c03e0		ORR $16, ZR, R0								
+  functions.go:81	0xa2128			f0000621		ADRP 815104(PC), R1							
+  functions.go:81	0xa212c			910f2021		ADD $968, R1, R1							
+  functions.go:81	0xa2130			b24003e2		ORR $1, ZR, R2								
+  functions.go:81	0xa2134			97fe1ccf		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:81	0xa2138			f90023e0		MOVD R0, 64(RSP)							
+  functions.go:81	0xa213c			b24003e3		ORR $1, ZR, R3								
+  functions.go:81	0xa2140			39000003		MOVB R3, (R0)								
+  functions.go:81	0xa2144			b27c03e0		ORR $16, ZR, R0								
+  functions.go:81	0xa2148			f0000621		ADRP 815104(PC), R1							
+  functions.go:81	0xa214c			910f2021		ADD $968, R1, R1							
+  functions.go:81	0xa2150			b24003e2		ORR $1, ZR, R2								
+  functions.go:81	0xa2154			97fe1cc7		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:81	0xa2158			d2808023		MOVD $1025, R3								
+  functions.go:81	0xa215c			79000003		MOVH R3, (R0)								
+  functions.go:81	0xa2160			d000087b		ADRP 1105920(PC), R27							
+  functions.go:81	0xa2164			b9486363		MOVWU 2144(R27), R3							
+  functions.go:81	0xa2168			35000063		CBNZW R3, 3(PC)								
+  functions.go:81	0xa216c			f94023e1		MOVD 64(RSP), R1							
+  functions.go:81	0xa2170			14000005		JMP 5(PC)								
+  functions.go:81	0xa2174			f94023e1		MOVD 64(RSP), R1							
+  functions.go:81	0xa2178			f9400422		MOVD 8(R1), R2								
+  functions.go:81	0xa217c			97ff9d45		CALL runtime.gcWriteBarrier2(SB)					
+  functions.go:81	0xa2180			a9000b20		STP (R0, R2), (R25)							
+  functions.go:81	0xa2184			f9000420		MOVD R0, 8(R1)								
+  functions.go:81	0xa2188			b24003e0		ORR $1, ZR, R0								
+  functions.go:81	0xa218c			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:81	0xa2190			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:81	0xa2194			d65f03c0		RET									
+  functions.go:71	0xa2198			b27c03e0		ORR $16, ZR, R0								
+  functions.go:71	0xa219c			f0000621		ADRP 815104(PC), R1							
+  functions.go:71	0xa21a0			910f2021		ADD $968, R1, R1							
+  functions.go:71	0xa21a4			b24003e2		ORR $1, ZR, R2								
+  functions.go:71	0xa21a8			97fe1cb2		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:71	0xa21ac			f90023e0		MOVD R0, 64(RSP)							
+  functions.go:71	0xa21b0			b24003e3		ORR $1, ZR, R3								
+  functions.go:71	0xa21b4			39000003		MOVB R3, (R0)								
+  functions.go:71	0xa21b8			b27c03e0		ORR $16, ZR, R0								
+  functions.go:71	0xa21bc			f0000621		ADRP 815104(PC), R1							
+  functions.go:71	0xa21c0			910f2021		ADD $968, R1, R1							
+  functions.go:71	0xa21c4			b24003e2		ORR $1, ZR, R2								
+  functions.go:71	0xa21c8			97fe1caa		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:71	0xa21cc			d2806023		MOVD $769, R3								
+  functions.go:71	0xa21d0			79000003		MOVH R3, (R0)								
+  functions.go:71	0xa21d4			d000087b		ADRP 1105920(PC), R27							
+  functions.go:71	0xa21d8			b9486363		MOVWU 2144(R27), R3							
+  functions.go:71	0xa21dc			35000063		CBNZW R3, 3(PC)								
+  functions.go:71	0xa21e0			f94023e1		MOVD 64(RSP), R1							
+  functions.go:71	0xa21e4			14000005		JMP 5(PC)								
+  functions.go:71	0xa21e8			f94023e1		MOVD 64(RSP), R1							
+  functions.go:71	0xa21ec			f9400422		MOVD 8(R1), R2								
+  functions.go:71	0xa21f0			97ff9d28		CALL runtime.gcWriteBarrier2(SB)					
+  functions.go:71	0xa21f4			a9000b20		STP (R0, R2), (R25)							
+  functions.go:71	0xa21f8			f9000420		MOVD R0, 8(R1)								
+  functions.go:71	0xa21fc			b27f03e0		ORR $2, ZR, R0								
+  functions.go:71	0xa2200			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:71	0xa2204			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:71	0xa2208			d65f03c0		RET									
+  functions.go:82	0xa220c			7100047f		CMPW $1, R3								
+  functions.go:82	0xa2210			540012a0		BEQ 149(PC)								
+  functions.go:84	0xa2214			7100087f		CMPW $2, R3								
+  functions.go:84	0xa2218			54000901		BNE 72(PC)								
+  functions.go:86	0xa221c			d3401c23		UBFX $0, R1, $8, R3							
+  functions.go:86	0xa2220			7100047f		CMPW $1, R3								
+  functions.go:87	0xa2224			54000068		BHI 3(PC)								
+  functions.go:93	0xa2228			34000463		CBZW R3, 35(PC)								
+  functions.go:93	0xa222c			14000003		JMP 3(PC)								
+  functions.go:89	0xa2230			7100087f		CMPW $2, R3								
+  functions.go:89	0xa2234			540003c1		BNE 30(PC)								
+  functions.go:124	0xa2238			b27c03e0		ORR $16, ZR, R0								
+  functions.go:124	0xa223c			f0000621		ADRP 815104(PC), R1							
+  functions.go:124	0xa2240			910f2021		ADD $968, R1, R1							
+  functions.go:124	0xa2244			b24003e2		ORR $1, ZR, R2								
+  functions.go:124	0xa2248			97fe1c8a		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:124	0xa224c			f90023e0		MOVD R0, 64(RSP)							
+  functions.go:124	0xa2250			d2804023		MOVD $513, R3								
+  functions.go:124	0xa2254			79000003		MOVH R3, (R0)								
+  functions.go:124	0xa2258			b27c03e0		ORR $16, ZR, R0								
+  functions.go:124	0xa225c			f0000621		ADRP 815104(PC), R1							
+  functions.go:124	0xa2260			910f2021		ADD $968, R1, R1							
+  functions.go:124	0xa2264			b24003e2		ORR $1, ZR, R2								
+  functions.go:124	0xa2268			97fe1c82		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:124	0xa226c			d2808023		MOVD $1025, R3								
+  functions.go:124	0xa2270			79000003		MOVH R3, (R0)								
+  functions.go:124	0xa2274			d000087b		ADRP 1105920(PC), R27							
+  functions.go:124	0xa2278			b9486363		MOVWU 2144(R27), R3							
+  functions.go:124	0xa227c			35000063		CBNZW R3, 3(PC)								
+  functions.go:124	0xa2280			f94023e1		MOVD 64(RSP), R1							
+  functions.go:124	0xa2284			14000005		JMP 5(PC)								
+  functions.go:124	0xa2288			f94023e1		MOVD 64(RSP), R1							
+  functions.go:124	0xa228c			f9400422		MOVD 8(R1), R2								
+  functions.go:124	0xa2290			97ff9d00		CALL runtime.gcWriteBarrier2(SB)					
+  functions.go:124	0xa2294			a9000b20		STP (R0, R2), (R25)							
+  functions.go:124	0xa2298			f9000420		MOVD R0, 8(R1)								
+  functions.go:124	0xa229c			b24003e0		ORR $1, ZR, R0								
+  functions.go:124	0xa22a0			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:124	0xa22a4			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:124	0xa22a8			d65f03c0		RET									
+  functions.go:91	0xa22ac			7100107f		CMPW $4, R3								
+  functions.go:91	0xa22b0			540000a0		BEQ 5(PC)								
+  functions.go:100	0xa22b4			aa1f03e1		MOVD ZR, R1								
+  functions.go:100	0xa22b8			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:100	0xa22bc			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:100	0xa22c0			d65f03c0		RET									
+  functions.go:92	0xa22c4			b27c03e0		ORR $16, ZR, R0								
+  functions.go:92	0xa22c8			f0000621		ADRP 815104(PC), R1							
+  functions.go:92	0xa22cc			910f2021		ADD $968, R1, R1							
+  functions.go:92	0xa22d0			b24003e2		ORR $1, ZR, R2								
+  functions.go:92	0xa22d4			97fe1c67		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:92	0xa22d8			f90023e0		MOVD R0, 64(RSP)							
+  functions.go:92	0xa22dc			d2802023		MOVD $257, R3								
+  functions.go:92	0xa22e0			79000003		MOVH R3, (R0)								
+  functions.go:92	0xa22e4			b27c03e0		ORR $16, ZR, R0								
+  functions.go:92	0xa22e8			f0000621		ADRP 815104(PC), R1							
+  functions.go:92	0xa22ec			910f2021		ADD $968, R1, R1							
+  functions.go:92	0xa22f0			b24003e2		ORR $1, ZR, R2								
+  functions.go:92	0xa22f4			97fe1c5f		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:92	0xa22f8			d2804023		MOVD $513, R3								
+  functions.go:92	0xa22fc			79000003		MOVH R3, (R0)								
+  functions.go:92	0xa2300			d000087b		ADRP 1105920(PC), R27							
+  functions.go:92	0xa2304			b9486363		MOVWU 2144(R27), R3							
+  functions.go:92	0xa2308			35000063		CBNZW R3, 3(PC)								
+  functions.go:92	0xa230c			f94023e1		MOVD 64(RSP), R1							
+  functions.go:92	0xa2310			14000005		JMP 5(PC)								
+  functions.go:92	0xa2314			f94023e1		MOVD 64(RSP), R1							
+  functions.go:92	0xa2318			f9400422		MOVD 8(R1), R2								
+  functions.go:92	0xa231c			97ff9cdd		CALL runtime.gcWriteBarrier2(SB)					
+  functions.go:92	0xa2320			a9000b20		STP (R0, R2), (R25)							
+  functions.go:92	0xa2324			f9000420		MOVD R0, 8(R1)								
+  functions.go:92	0xa2328			aa1f03e0		MOVD ZR, R0								
+  functions.go:92	0xa232c			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:92	0xa2330			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:92	0xa2334			d65f03c0		RET									
+  functions.go:103	0xa2338			d3401c23		UBFX $0, R1, $8, R3							
+  functions.go:103	0xa233c			7100047f		CMPW $1, R3								
+  functions.go:104	0xa2340			54000068		BHI 3(PC)								
+  functions.go:110	0xa2344			34000243		CBZW R3, 18(PC)								
+  functions.go:110	0xa2348			14000005		JMP 5(PC)								
+  functions.go:106	0xa234c			7100087f		CMPW $2, R3								
+  functions.go:106	0xa2350			54000360		BEQ 27(PC)								
+  functions.go:108	0xa2354			7100107f		CMPW $4, R3								
+  functions.go:108	0xa2358			540001a1		BNE 13(PC)								
+  functions.go:121	0xa235c			b27c03e0		ORR $16, ZR, R0								
+  functions.go:121	0xa2360			f0000621		ADRP 815104(PC), R1							
+  functions.go:121	0xa2364			910f2021		ADD $968, R1, R1							
+  functions.go:121	0xa2368			b24003e2		ORR $1, ZR, R2								
+  functions.go:121	0xa236c			97fe1c41		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:121	0xa2370			d2804023		MOVD $513, R3								
+  functions.go:121	0xa2374			79000003		MOVH R3, (R0)								
+  functions.go:121	0xa2378			aa0003e1		MOVD R0, R1								
+  functions.go:121	0xa237c			aa1f03e0		MOVD ZR, R0								
+  functions.go:121	0xa2380			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:121	0xa2384			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:121	0xa2388			d65f03c0		RET									
+  functions.go:117	0xa238c			b27c03e0		ORR $16, ZR, R0								
+  functions.go:117	0xa2390			f0000621		ADRP 815104(PC), R1							
+  functions.go:117	0xa2394			910f2021		ADD $968, R1, R1							
+  functions.go:117	0xa2398			b24003e2		ORR $1, ZR, R2								
+  functions.go:117	0xa239c			97fe1c35		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:117	0xa23a0			b24003e3		ORR $1, ZR, R3								
+  functions.go:117	0xa23a4			39000003		MOVB R3, (R0)								
+  functions.go:117	0xa23a8			aa0003e1		MOVD R0, R1								
+  functions.go:117	0xa23ac			b27f03e0		ORR $2, ZR, R0								
+  functions.go:117	0xa23b0			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:117	0xa23b4			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:117	0xa23b8			d65f03c0		RET									
+  functions.go:107	0xa23bc			b27c03e0		ORR $16, ZR, R0								
+  functions.go:107	0xa23c0			f0000621		ADRP 815104(PC), R1							
+  functions.go:107	0xa23c4			910f2021		ADD $968, R1, R1							
+  functions.go:107	0xa23c8			b24003e2		ORR $1, ZR, R2								
+  functions.go:107	0xa23cc			97fe1c29		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:107	0xa23d0			f90023e0		MOVD R0, 64(RSP)							
+  functions.go:107	0xa23d4			b24003e3		ORR $1, ZR, R3								
+  functions.go:107	0xa23d8			39000003		MOVB R3, (R0)								
+  functions.go:107	0xa23dc			b27c03e0		ORR $16, ZR, R0								
+  functions.go:107	0xa23e0			f0000621		ADRP 815104(PC), R1							
+  functions.go:107	0xa23e4			910f2021		ADD $968, R1, R1							
+  functions.go:107	0xa23e8			b24003e2		ORR $1, ZR, R2								
+  functions.go:107	0xa23ec			97fe1c21		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:107	0xa23f0			f9001fe0		MOVD R0, 56(RSP)							
+  functions.go:107	0xa23f4			d2804023		MOVD $513, R3								
+  functions.go:107	0xa23f8			79000003		MOVH R3, (R0)								
+  functions.go:107	0xa23fc			b27c03e0		ORR $16, ZR, R0								
+  functions.go:107	0xa2400			f0000621		ADRP 815104(PC), R1							
+  functions.go:107	0xa2404			910f2021		ADD $968, R1, R1							
+  functions.go:107	0xa2408			b24003e2		ORR $1, ZR, R2								
+  functions.go:107	0xa240c			97fe1c19		CALL runtime.mallocgcSmallScanNoHeaderSC2(SB)				
+  functions.go:107	0xa2410			d2808023		MOVD $1025, R3								
+  functions.go:107	0xa2414			79000003		MOVH R3, (R0)								
+  functions.go:107	0xa2418			d000087b		ADRP 1105920(PC), R27							
+  functions.go:107	0xa241c			b9486363		MOVWU 2144(R27), R3							
+  functions.go:107	0xa2420			35000083		CBNZW R3, 4(PC)								
+  functions.go:107	0xa2424			f94023e1		MOVD 64(RSP), R1							
+  functions.go:107	0xa2428			f9401fe3		MOVD 56(RSP), R3							
+  functions.go:107	0xa242c			14000008		JMP 8(PC)								
+  functions.go:107	0xa2430			f94023e1		MOVD 64(RSP), R1							
+  functions.go:107	0xa2434			f9400422		MOVD 8(R1), R2								
+  functions.go:107	0xa2438			f9401fe3		MOVD 56(RSP), R3							
+  functions.go:107	0xa243c			f9400464		MOVD 8(R3), R4								
+  functions.go:107	0xa2440			97ff9c9c		CALL runtime.gcWriteBarrier4(SB)					
+  functions.go:107	0xa2444			a9001320		STP (R0, R4), (R25)							
+  functions.go:107	0xa2448			a9010b23		STP (R3, R2), 16(R25)							
+  functions.go:107	0xa244c			f9000460		MOVD R0, 8(R3)								
+  functions.go:107	0xa2450			f9000423		MOVD R3, 8(R1)								
+  functions.go:107	0xa2454			b24003e0		ORR $1, ZR, R0								
+  functions.go:107	0xa2458			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:107	0xa245c			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:107	0xa2460			d65f03c0		RET									
+  functions.go:83	0xa2464			aa1f03e1		MOVD ZR, R1								
+  functions.go:83	0xa2468			f85f83fd		MOVD -8(RSP), R29							
+  functions.go:83	0xa246c			f84507fe		MOVD.P 80(RSP), R30							
+  functions.go:83	0xa2470			d65f03c0		RET									
+  functions.go:60	0xa2474			390023e0		MOVB R0, 8(RSP)								
+  functions.go:60	0xa2478			390027e1		MOVB R1, 9(RSP)								
+  functions.go:60	0xa247c			aa1e03e3		MOVD R30, R3								
+  functions.go:60	0xa2480			97ff9500		CALL runtime.morestack_noctxt.abi0(SB)					
+  functions.go:60	0xa2484			394023e0		MOVBU 8(RSP), R0							
+  functions.go:60	0xa2488			394027e1		MOVBU 9(RSP), R1							
+  functions.go:60	0xa248c			17ffff11		JMP github.com/franchb/lean-go-binproof/go/release.StepResult(SB)	

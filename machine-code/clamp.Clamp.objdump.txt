@@ -1,0 +1,5 @@
+TEXT github.com/franchb/lean-go-binproof/go/clamp.Clamp(SB) github.com/franchb/lean-go-binproof/go/clamp/functions.go
+  functions.go:14	0xa2020			d503201f		NOOP			
+  functions.go:7	0xa2024			eb00003f		CMP R0, R1		
+  functions.go:15	0xa2028			9a812000		CSEL HS, R0, R1, R0	
+  functions.go:7	0xa202c			d65f03c0		RET			

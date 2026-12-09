@@ -1,0 +1,41 @@
+TEXT github.com/franchb/lean-go-binproof/go/release.Enabled(SB) github.com/franchb/lean-go-binproof/go/release/functions.go
+  functions.go:8	0xa2030			d3401c02		UBFX $0, R0, $8, R2	
+  functions.go:8	0xa2034			350001e2		CBNZW R2, 15(PC)	
+  functions.go:10	0xa2038			d3401c21		UBFX $0, R1, $8, R1	
+  functions.go:10	0xa203c			7100043f		CMPW $1, R1		
+  functions.go:11	0xa2040			54000088		BHI 4(PC)		
+  functions.go:15	0xa2044			340000e1		CBZW R1, 7(PC)		
+  functions.go:12	0xa2048			aa1f03e0		MOVD ZR, R0		
+  functions.go:12	0xa204c			d65f03c0		RET			
+  functions.go:17	0xa2050			7100083f		CMPW $2, R1		
+  functions.go:17	0xa2054			54000060		BEQ 3(PC)		
+  functions.go:13	0xa2058			7100103f		CMPW $4, R1		
+  functions.go:13	0xa205c			54000060		BEQ 3(PC)		
+  functions.go:24	0xa2060			b24003e0		ORR $1, ZR, R0		
+  functions.go:24	0xa2064			d65f03c0		RET			
+  functions.go:14	0xa2068			aa1f03e0		MOVD ZR, R0		
+  functions.go:14	0xa206c			d65f03c0		RET			
+  functions.go:25	0xa2070			7100045f		CMPW $1, R2		
+  functions.go:25	0xa2074			540002a0		BEQ 21(PC)		
+  functions.go:27	0xa2078			7100085f		CMPW $2, R2		
+  functions.go:27	0xa207c			54000221		BNE 17(PC)		
+  functions.go:29	0xa2080			d3401c21		UBFX $0, R1, $8, R1	
+  functions.go:29	0xa2084			7100043f		CMPW $1, R1		
+  functions.go:30	0xa2088			54000088		BHI 4(PC)		
+  functions.go:36	0xa208c			340000e1		CBZW R1, 7(PC)		
+  functions.go:31	0xa2090			b24003e0		ORR $1, ZR, R0		
+  functions.go:31	0xa2094			d65f03c0		RET			
+  functions.go:32	0xa2098			7100083f		CMPW $2, R1		
+  functions.go:32	0xa209c			540000e0		BEQ 7(PC)		
+  functions.go:34	0xa20a0			7100103f		CMPW $4, R1		
+  functions.go:34	0xa20a4			54000060		BEQ 3(PC)		
+  functions.go:43	0xa20a8			aa1f03e0		MOVD ZR, R0		
+  functions.go:43	0xa20ac			d65f03c0		RET			
+  functions.go:35	0xa20b0			b24003e0		ORR $1, ZR, R0		
+  functions.go:35	0xa20b4			d65f03c0		RET			
+  functions.go:33	0xa20b8			b24003e0		ORR $1, ZR, R0		
+  functions.go:33	0xa20bc			d65f03c0		RET			
+  functions.go:45	0xa20c0			b24003e0		ORR $1, ZR, R0		
+  functions.go:45	0xa20c4			d65f03c0		RET			
+  functions.go:26	0xa20c8			aa1f03e0		MOVD ZR, R0		
+  functions.go:26	0xa20cc			d65f03c0		RET			

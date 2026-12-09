@@ -1,0 +1,6 @@
+# Everything the results depend on. Bump together and re-run scripts/check-all.sh.
+GO_VERSION=go1.27.4
+LEAN_GO_COMMIT=f4e933ac6c60789dfa92b8ff410d8faab7a352a1
+LEAN_GO_FSM_COMMIT=d144a97ed7b9ce6ca18943b31861ff06e7041d25
+LNSYM_COMMIT=9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e
+LEAN_TOOLCHAIN=leanprover/lean4:v4.35.0
